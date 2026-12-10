@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official text of French law (legifrance.gouv.fr)
+    url: https://www.legifrance.gouv.fr
+    about: This repository is not an official version of the law. Check the official text there.

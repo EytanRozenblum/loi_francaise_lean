@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-10",
+ "snapshot": "20261209-215857",
+ "source": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/",
+ "archives": [
+  {
+   "name": "Freemium_legi_global_20261108-140000.tar.gz",
+   "stamp": "20261108-140000",
+   "kind": "global",
+   "size": 1260809118,
+   "last_modified": "Sun, 08 Nov 2026 11:44:57 GMT",
+   "sha256": "90c9dc4a0a362943eef055881f00a727ac5d5f08fb9b4ec472e9da6da572bda2"
+  },
+  {
+   "name": "LEGI_20261108-210452.tar.gz",
+   "stamp": "20261108-210452",
+   "kind": "increment",
+   "size": 554146,
+   "last_modified": "Sun, 08 Nov 2026 20:08:30 GMT",
+   "sha256": "43b7f7726c232e5ad6088f297ce8cf915633ad87281f29af4b8d975bd2a837e5"
+  },
+  {
+   "name": "LEGI_20261109-212854.tar.gz",
+   "stamp": "20261109-212854",
+   "kind": "increment",
+   "size": 2889690,
+   "last_modified": "Mon, 09 Nov 2026 20:33:24 GMT",
+   "sha256": "b1ed8ae19727e8dd5793d00f018e891db4928bedf61bde9b90faf16ecf27070f"
+  },
+  {
+   "name": "LEGI_20261110-213159.tar.gz",
+   "stamp": "20261110-213159",
+   "kind": "increment",
+   "size": 6939368,
+   "last_modified": "Tue, 10 Nov 2026 20:41:57 GMT",
+   "sha256": "7a8c8a2fb109f33bd6c7dab5ffc9769becd51693aefc080b45ffbf307ae34cd9"
+  },
+  {
+   "name": "LEGI_20261111-211545.tar.gz",
+   "stamp": "20261111-211545",
+   "kind": "increment",
+   "size": 1474817,
+   "last_modified": "Wed, 11 Nov 2026 20:18:53 GMT",
+   "sha256": "7fec19a8d5d18e6d8d3ed831fc2c3eaec5d33db11f931541481b597579ec8539"
+  },
+  {
+   "name": "LEGI_20261112-210355.tar.gz",
+   "stamp": "20261112-210355",
+   "kind": "increment",
+   "size": 1441412,
+   "last_modified": "Thu, 12 Nov 2026 20:07:30 GMT",
+   "sha256": "5ebdc1df108f747e75d7abf2f2aa284c492c398ea3bfb501057a45286bb3411c"
+  },
+  {
+   "name": "LEGI_20261113-215108.tar.gz",
+   "stamp": "20261113-215108",
+   "kind": "increment",
+   "size": 6463807,
+   "last_modified": "Fri, 13 Nov 2026 20:55:23 GMT",
+   "sha256": "dad9a39105d58d9faea3153ea02e828255b4c5324f9e4221187e637ebb2b970b"
+  },
+  {
+   "name": "LEGI_20261114-210430.tar.gz",
+   "stamp": "20261114-210430",
+   "kind": "increment",
+   "size": 737687,
+   "last_modified": "Sat, 14 Nov 2026 20:06:55 GMT",
+   "sha256": "8222412a7f24f6f9f62178785c5a1a8fb6cdc674ba2ce9b3a3395e3c91b8b916"
+  },
+  {
+   "name": "LEGI_20261115-205552.tar.gz",
+   "stamp": "20261115-205552",
+   "kind": "increment",
+   "size": 1814064,
+   "last_modified": "Sun, 15 Nov 2026 19:58:02 GMT",
+   "sha256": "c00eb0c3fccca6779fb66b2e6f91fc25032c04892b37d4e71fd82b8a903e5686"
+  },
+  {
+   "name": "LEGI_20261116-104909.tar.gz",
+   "stamp": "20261116-104909",
+   "kind": "increment",
+   "size": 3161,
+   "last_modified": "Mon, 16 Nov 2026 09:49:52 GMT",
+   "sha256": "5326caac1a7cfb22fa3bc81c2dad4efec65ae9d5f3bfec8869e077501e52359e"
+  },
+  {
+   "name": "LEGI_20261116-212357.tar.gz",
+   "stamp": "20261116-212357",
+   "kind": "increment",
+   "size": 5572267,
+   "last_modified": "Mon, 16 Nov 2026 20:27:50 GMT",
+   "sha256": "f0937ab12111eea7eae52f5f4bd5c88707d90b93e86684eea4dac8d8074d1296"
+  },
+  {
+   "name": "LEGI_20261117-212708.tar.gz",
+   "stamp": "20261117-212708",
+   "kind": "increment",
+   "size": 7273248,
+   "last_modified": "Tue, 17 Nov 2026 20:31:08 GMT",
+   "sha256": "4b4f8310164a307d7bd9ea7406260ab2d014c30a7488e2e4651ab4839c0658e6"
+  },
+  {
+   "name": "LEGI_20261118-214555.tar.gz",
+   "stamp": "20261118-214555",
+   "kind": "increment",
+   "size": 4260228,
+   "last_modified": "Wed, 18 Nov 2026 20:49:08 GMT",
+   "sha256": "dd8714e5ce638550358a02583711ac95d8b86fac80d0e61196cb2b6069c774e7"
+  },
+  {
+   "name": "LEGI_20261119-214726.tar.gz",
+   "stamp": "20261119-214726",
+   "kind": "increment",
+   "size": 4551603,
+   "last_modified": "Thu, 19 Nov 2026 20:50:42 GMT",
+   "sha256": "9975590ada1a7c495213d8638bd4a2c1359a59bc3f5febde918c0586f4679179"
+  },
+  {
+   "name": "LEGI_20261120-222218.tar.gz",
+   "stamp": "20261120-222218",
+   "kind": "increment",
+   "size": 14663849,
+   "last_modified": "Fri, 20 Nov 2026 21:28:31 GMT",
+   "sha256": "a83f756d2c6b6850afe6bf58e645fb53c1a920651d8f2a31d1befaa4c3748d32"
+  },
+  {
+   "name": "LEGI_20261121-212437.tar.gz",
+   "stamp": "20261121-212437",
+   "kind": "increment",
+   "size": 1603517,
+   "last_modified": "Sat, 21 Nov 2026 20:28:10 GMT",
+   "sha256": "acf12e52a1d580f88eff2760ebeda749bf25a0e27180b23b1ce691b9d477c921"
+  },
+  {
+   "name": "LEGI_20261122-205652.tar.gz",
+   "stamp": "20261122-205652",
+   "kind": "increment",
+   "size": 609176,
+   "last_modified": "Sun, 22 Nov 2026 20:00:02 GMT",
+   "sha256": "f2d283668adfa0503194e6d431373424c0f02aeb96a8e701de66da6b3761472e"
+  },
+  {
+   "name": "LEGI_20261123-101912.tar.gz",
+   "stamp": "20261123-101912",
+   "kind": "increment",
+   "size": 9736,
+   "last_modified": "Mon, 23 Nov 2026 09:19:54 GMT",
+   "sha256": "8daecca70ba1b4e22d0a95c646414ca26e25168ec2fabb49ee92dbeb42e056d8"
+  },
+  {
+   "name": "LEGI_20261123-213608.tar.gz",
+   "stamp": "20261123-213608",
+   "kind": "increment",
+   "size": 5445751,
+   "last_modified": "Mon, 23 Nov 2026 20:40:42 GMT",
+   "sha256": "64c91089575952ca298256d63e59bb9a2017b5f8ce6b5272ef97f506d466d7aa"
+  },
+  {
+   "name": "LEGI_20261124-221545.tar.gz",
+   "stamp": "20261124-221545",
+   "kind": "increment",
+   "size": 13601648,
+   "last_modified": "Tue, 24 Nov 2026 21:21:36 GMT",
+   "sha256": "48367a251f52d5dbc3e988904ed5ba094ccc157252b289ee6a30e35cc438bb55"
+  },
+  {
+   "name": "LEGI_20261125-221117.tar.gz",
+   "stamp": "20261125-221117",
+   "kind": "increment",
+   "size": 7246845,
+   "last_modified": "Wed, 25 Nov 2026 21:16:09 GMT",
+   "sha256": "c00e7a0472e331bf063f1ceac5b7eec2506dad25da57b14fb0ad53c621d0ed9c"
+  },
+  {
+   "name": "LEGI_20261126-215653.tar.gz",
+   "stamp": "20261126-215653",
+   "kind": "increment",
+   "size": 3452444,
+   "last_modified": "Thu, 26 Nov 2026 20:59:57 GMT",
+   "sha256": "3cecec91f1181294d92f17b95df6185afd95192760d74080eb39ac754c48a1e7"
+  },
+  {
+   "name": "LEGI_20261127-214834.tar.gz",
+   "stamp": "20261127-214834",
+   "kind": "increment",
+   "size": 11975640,
+   "last_modified": "Fri, 27 Nov 2026 20:52:08 GMT",
+   "sha256": "890bd08896e4acc468e0f2c70be678b7167f37f28fb01a9558ef5a90a6756dbe"
+  },
+  {
+   "name": "LEGI_20261128-212330.tar.gz",
+   "stamp": "20261128-212330",
+   "kind": "increment",
+   "size": 1748862,
+   "last_modified": "Sat, 28 Nov 2026 20:25:55 GMT",
+   "sha256": "0cadae47a86d0c665c942d45fb48013451087e988ed9e24a579f6d980ec8434a"
+  },
+  {
+   "name": "LEGI_20261129-205037.tar.gz",
+   "stamp": "20261129-205037",
+   "kind": "increment",
+   "size": 522509,
+   "last_modified": "Sun, 29 Nov 2026 19:52:51 GMT",
+   "sha256": "a8f9fa710ed07806cc1d92486e1d63654e871cce99e7854474660edc983bcca7"
+  },
+  {
+   "name": "LEGI_20261130-101410.tar.gz",
+   "stamp": "20261130-101410",
+   "kind": "increment",
+   "size": 3156,
+   "last_modified": "Mon, 30 Nov 2026 09:14:54 GMT",
+   "sha256": "17e12a9e973c9810f71194f329b4bbe1e456038ec1d4400ddb238b4bd9fdd9bc"
+  },
+  {
+   "name": "LEGI_20261130-213442.tar.gz",
+   "stamp": "20261130-213442",
+   "kind": "increment",
+   "size": 2914199,
+   "last_modified": "Mon, 30 Nov 2026 20:39:04 GMT",
+   "sha256": "8cac5c6e752cbad330cec4a630fd9a7b5b6d1747f6e86c9b190d614a645cbf87"
+  },
+  {
+   "name": "LEGI_20261201-220211.tar.gz",
+   "stamp": "20261201-220211",
+   "kind": "increment",
+   "size": 16838610,
+   "last_modified": "Tue, 01 Dec 2026 21:07:41 GMT",
+   "sha256": "bd3c5fdcb31ce7ce7a51a125e256e5308c7f18a53d0ce77b113acb7bab4be762"
+  },
+  {
+   "name": "LEGI_20261202-212925.tar.gz",
+   "stamp": "20261202-212925",
+   "kind": "increment",
+   "size": 2492258,
+   "last_modified": "Wed, 02 Dec 2026 20:32:06 GMT",
+   "sha256": "87a9106f98f0159f591aac30435647ad3cc938b4e89f60cbaa47cd377a998dca"
+  },
+  {
+   "name": "LEGI_20261203-215001.tar.gz",
+   "stamp": "20261203-215001",
+   "kind": "increment",
+   "size": 5986093,
+   "last_modified": "Thu, 03 Dec 2026 20:53:15 GMT",
+   "sha256": "db5ff7e1af561cce38b9d8cfbc15364f731aaa1cebbed7ba02d78a75f9f4fd04"
+  },
+  {
+   "name": "LEGI_20261204-215915.tar.gz",
+   "stamp": "20261204-215915",
+   "kind": "increment",
+   "size": 12430106,
+   "last_modified": "Fri, 04 Dec 2026 21:03:37 GMT",
+   "sha256": "4fbf8b02a9f1e6a636d3550fd0d3b63a6c4fa7f4ff23f47ce4d106b375be9832"
+  },
+  {
+   "name": "LEGI_20261205-212714.tar.gz",
+   "stamp": "20261205-212714",
+   "kind": "increment",
+   "size": 1798587,
+   "last_modified": "Sat, 05 Dec 2026 20:29:37 GMT",
+   "sha256": "cd4385d209e68a70470d5d9a192ba6fa75d20d252bec2ae254d92fa0a12363bd"
+  },
+  {
+   "name": "LEGI_20261206-205548.tar.gz",
+   "stamp": "20261206-205548",
+   "kind": "increment",
+   "size": 728968,
+   "last_modified": "Sun, 06 Dec 2026 19:57:58 GMT",
+   "sha256": "9acc3e8750e139b66592be1d85391aca76e8db411c97318f524259f64a7d1119"
+  },
+  {
+   "name": "LEGI_20261207-212957.tar.gz",
+   "stamp": "20261207-212957",
+   "kind": "increment",
+   "size": 19168655,
+   "last_modified": "Mon, 07 Dec 2026 20:34:54 GMT",
+   "sha256": "838ef95c223bd8c850bb87c3841e71fa10c3f47cc861c9feb43a00c1eb3ed592"
+  },
+  {
+   "name": "LEGI_20261208-215442.tar.gz",
+   "stamp": "20261208-215442",
+   "kind": "increment",
+   "size": 21029514,
+   "last_modified": "Tue, 08 Dec 2026 20:59:50 GMT",
+   "sha256": "560f45c9d27b0341c265e2eb9a6c520f7c81264aca8a684f053df90230e4da42"
+  },
+  {
+   "name": "LEGI_20261209-215857.tar.gz",
+   "stamp": "20261209-215857",
+   "kind": "increment",
+   "size": 8785549,
+   "last_modified": "Wed, 09 Dec 2026 21:03:47 GMT",
+   "sha256": "62892e97054596daa04c60941bfb171793550da48c565bbd22a5c9dd4edcc6c1"
+  }
+ ]
+}

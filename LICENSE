@@ -1,0 +1,68 @@
+MIT License
+
+Copyright (c) 2026 Eytan Rozenblum
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+Portions adapted from lean-dutch-law (https://github.com/degrootruben/lean-dutch-law)
+
+The layout of this repository, the balanced tree read by heap codes
+(`Tree.at` in FrLaw/Basic.lean, `heap_codes` and `emit_tree` in
+tools/generate.py) and the outline of tools/check_lean_source.py,
+tools/check_counts.py, tools/render_readme.py and tools/build_stats.py follow
+that project, which is published under the MIT licence:
+
+    Copyright (c) 2026 Ruben de Groot
+
+    Permission is hereby granted, free of charge, to any person obtaining a
+    copy of this software and associated documentation files (the "Software"),
+    to deal in the Software without restriction, including without limitation
+    the rights to use, copy, modify, merge, publish, distribute, sublicense,
+    and/or sell copies of the Software, and to permit persons to whom the
+    Software is furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in
+    all copies or substantial portions of the Software.
+
+-------------------------------------------------------------------------------
+
+Note on the law and the data (not part of the MIT licence above)
+
+The MIT licence covers the code in this repository: the Python tools in tools/,
+FrLaw/Basic.lean, the CI configuration and the documentation.
+
+It does not cover the law itself, nor the data derived from it (the generated
+modules in FrLaw/Num/, FrLaw/D/, FrLaw/C/, FrLaw/Index.lean, FrLaw/Num.lean and
+FrLaw.lean, and the files in results/):
+
+- The source is the LEGI database ("Codes, lois et règlements consolidés")
+  published by the Direction de l'information légale et administrative (DILA):
+  https://echanges.dila.gouv.fr/OPENDATA/LEGI/
+  data.gouv.fr lists it under the Licence Ouverte / Open Licence (Etalab), which
+  allows reuse provided the source and the date of its last update are stated:
+  https://www.data.gouv.fr/datasets/legi-codes-lois-et-reglements-consolides
+  https://www.etalab.gouv.fr/licence-ouverte-open-licence
+  Source: DILA, base LEGI. Date of last update: see results/snapshot.json.
+- The data derived from it in this repository is offered under the same licence.
+
+This repository is not an official version of French law. The DILA has no part
+in it and does not endorse it. For the authoritative text, see
+https://www.legifrance.gouv.fr.

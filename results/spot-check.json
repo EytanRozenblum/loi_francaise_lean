@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-10",
+  "seed": 1,
+  "sampled": {
+    "ok": 2000,
+    "dead": 2000,
+    "dangling": 355,
+    "text-not-in-force": 2000
+  },
+  "disagreements": 0
+}

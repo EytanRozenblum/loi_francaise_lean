@@ -1,0 +1,59 @@
+# Checks on every push and pull request:
+#  - checks: no sorry / native_decide / axioms in any Lean file, results/counts.json agrees with
+#    the CSVs and Lean files it summarises, and the text pattern passes its cases (pure Python,
+#    about a minute);
+#  - smoke: kernel-check four key texts (Constitution, Code civil, Code pénal, loi Informatique
+#    et libertés) plus the hand-written library FrLaw.Basic and the index of texts in force.
+#    Lake also builds the data modules they import, with their well-formedness theorems.
+# The full build of all modules runs in full-build.yml.
+name: Lean
+
+on:
+  push:
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: No sorry, native_decide or axioms
+        run: python3 -I tools/check_lean_source.py
+      - name: counts.json agrees with the results
+        run: python3 -I tools/check_counts.py
+      - name: The pattern that looks for a number in a text
+        run: python3 -I tools/test_mention.py
+
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Installs elan and the toolchain pinned in lean-toolchain. The build step is ours, so the
+      # action only sets Lean up. No .lake cache: a cache hit would skip the kernel checks this
+      # job exists to run.
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          use-github-cache: false
+      - name: Smoke build (kernel-checks the selected texts)
+        env:
+          LEAN_NUM_THREADS: "2"
+        run: |
+          mapfile -t modules < <(python3 -I tools/smoke_modules.py)
+          echo "Building: ${modules[*]}"
+          lake build "${modules[@]}"

@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-10",
+  "snapshot": "20261209-215857",
+  "source": "DILA, base LEGI (https://echanges.dila.gouv.fr/OPENDATA/LEGI/)",
+  "archives": 36,
+  "texts_known": 151297,
+  "texts_in_force": 119861,
+  "texts_in_force_by_nature": {
+    "ARRETE": 70269,
+    "DECRET": 44929,
+    "LOI": 2990,
+    "ORDONNANCE": 1319,
+    "LOI_ORGANIQUE": 106,
+    "CODE": 76,
+    "DELIBERATION": 50,
+    "ACCORD_FONCTION_PUBLIQUE": 32,
+    "AVIS": 26,
+    "DECISION": 25,
+    "LOI_CONSTIT": 19,
+    "DECRET_LOI": 12,
+    "CONSTITUTION": 3,
+    "(none)": 2,
+    "DECLARATION": 1,
+    "CONVENTION": 1,
+    "CIRCULAIRE": 1
+  },
+  "codes_in_force": 76,
+  "texts_checked": 119861,
+  "texts_checked_by_nature": {
+    "ARRETE": 70269,
+    "DECRET": 44929,
+    "LOI": 2990,
+    "ORDONNANCE": 1319,
+    "LOI_ORGANIQUE": 106,
+    "CODE": 76,
+    "DELIBERATION": 50,
+    "ACCORD_FONCTION_PUBLIQUE": 32,
+    "AVIS": 26,
+    "DECISION": 25,
+    "LOI_CONSTIT": 19,
+    "DECRET_LOI": 12,
+    "CONSTITUTION": 3,
+    "(none)": 2,
+    "DECLARATION": 1,
+    "CONVENTION": 1,
+    "CIRCULAIRE": 1
+  },
+  "texts_data_only": 0,
+  "articles_in_force": 696934,
+  "articles_not_in_force": 356810,
+  "sections_in_force": 145088,
+  "sections_not_in_force": 44953,
+  "nodes": 1243785,
+  "identifiers_indexed": 2284488,
+  "article_numbers_indexed": 1025264,
+  "distinct_article_numbers": 167185,
+  "tagged_references_total": 828143,
+  "checked_by_kernel": 754170,
+  "in_articles": {
+    "references": 497890,
+    "checked_by_kernel": 451352,
+    "internal": 182634,
+    "external": 276989,
+    "internal_whole_text": 8271,
+    "resolve_in_force": 387868,
+    "internal_dangling": 177,
+    "external_dangling": 162,
+    "dangling": 339,
+    "dangling_former_number": 170,
+    "dangling_number_never_borne": 99,
+    "dangling_no_number": 65,
+    "dangling_section": 5,
+    "internal_dead": 6119,
+    "external_dead": 23623,
+    "dead": 29742,
+    "text_not_in_force": 33403,
+    "number_in_text": {
+      "ok": {
+        "looked_for": 327026,
+        "found": 316107
+      },
+      "dead": {
+        "looked_for": 29533,
+        "found": 24995
+      },
+      "dangling": {
+        "looked_for": 269,
+        "found": 127
+      },
+      "text-not-in-force": {
+        "looked_for": 11410,
+        "found": 10469
+      }
+    },
+    "stale_id": 67320,
+    "stale_id_found_by_number": 66981,
+    "renumbered": 280,
+    "untargeted": 38241,
+    "other_collection": 26,
+    "no_text": 0,
+    "not_in_build": 0
+  },
+  "in_amending_articles": {
+    "references": 6422,
+    "checked_by_kernel": 6070,
+    "internal": 97,
+    "external": 6053,
+    "internal_whole_text": 80,
+    "resolve_in_force": 4348,
+    "internal_dangling": 0,
+    "external_dangling": 2,
+    "dangling": 2,
+    "dangling_former_number": 0,
+    "dangling_number_never_borne": 1,
+    "dangling_no_number": 1,
+    "dangling_section": 0,
+    "internal_dead": 1,
+    "external_dead": 750,
+    "dead": 751,
+    "text_not_in_force": 969,
+    "number_in_text": {
+      "ok": {
+        "looked_for": 3156,
+        "found": 2406
+      },
+      "dead": {
+        "looked_for": 739,
+        "found": 576
+      },
+      "dangling": {
+        "looked_for": 1,
+        "found": 1
+      },
+      "text-not-in-force": {
+        "looked_for": 90,
+        "found": 74
+      }
+    },
+    "stale_id": 712,
+    "stale_id_found_by_number": 710,
+    "renumbered": 0,
+    "untargeted": 272,
+    "other_collection": 0,
+    "no_text": 0,
+    "not_in_build": 0
+  },
+  "in_visas": {
+    "references": 323831,
+    "checked_by_kernel": 296748,
+    "internal": 21,
+    "external": 296738,
+    "internal_whole_text": 11,
+    "resolve_in_force": 260664,
+    "internal_dangling": 0,
+    "external_dangling": 19,
+    "dangling": 19,
+    "dangling_former_number": 8,
+    "dangling_number_never_borne": 11,
+    "dangling_no_number": 0,
+    "dangling_section": 0,
+    "internal_dead": 0,
+    "external_dead": 7996,
+    "dead": 7996,
+    "text_not_in_force": 28069,
+    "number_in_text": {
+      "ok": {
+        "looked_for": 53483,
+        "found": 48086
+      },
+      "dead": {
+        "looked_for": 7945,
+        "found": 5622
+      },
+      "dangling": {
+        "looked_for": 19,
+        "found": 11
+      },
+      "text-not-in-force": {
+        "looked_for": 903,
+        "found": 783
+      }
+    },
+    "stale_id": 12940,
+    "stale_id_found_by_number": 12921,
+    "renumbered": 54,
+    "untargeted": 26991,
+    "other_collection": 81,
+    "no_text": 0,
+    "not_in_build": 0
+  },
+  "dead_targets_in_articles_by_state": {
+    "ABROGE": 24521,
+    "non renseigné": 2505,
+    "TRANSFERE": 1854,
+    "MODIFIE_MORT_NE": 663,
+    "PERIME": 123,
+    "VIGUEUR_DIFF": 42,
+    "MODIFIE": 26,
+    "ANNULE": 7,
+    "DISJOINT": 1
+  },
+  "dead_targets_in_articles_by_text": [
+    {
+      "cid": "LEGITEXT000006072050",
+      "titre": "Code du travail",
+      "references": 3771
+    },
+    {
+      "cid": "LEGITEXT000006073189",
+      "titre": "Code de la sécurité sociale",
+      "references": 2849
+    },
+    {
+      "cid": "LEGITEXT000006072665",
+      "titre": "Code de la santé publique",
+      "references": 2216
+    },
+    {
+      "cid": "LEGITEXT000006074096",
+      "titre": "Code de la construction et de l'habitation",
+      "references": 1309
+    },
+    {
+      "cid": "LEGITEXT000006071367",
+      "titre": "Code rural et de la pêche maritime",
+      "references": 881
+    },
+    {
+      "cid": "JORFTEXT000000501099",
+      "titre": "Loi n° 84-16 du 11 janvier 1984",
+      "references": 698
+    },
+    {
+      "cid": "LEGITEXT000006071570",
+      "titre": "Code des douanes",
+      "references": 668
+    },
+    {
+      "cid": "JORFTEXT000000504704",
+      "titre": "Loi n° 83-634 du 13 juillet 1983",
+      "references": 627
+    }
+  ],
+  "not_checkable": {
+    "untargeted": 65504,
+    "other_collection": 107,
+    "no_text": 0
+  },
+  "lean": {
+    "number_modules": 42,
+    "data_modules": 179,
+    "check_modules": 283,
+    "reference_theorems": 124797,
+    "well_formed_theorems": 1181,
+    "well_formed_pieces": 2802,
+    "encoding_theorems": 669,
+    "index_theorems": 1,
+    "theorems": 129450
+  },
+  "data_notes": {
+    "article versions listed in a struct without a file": 6,
+    "articles not reachable from the struct of their text (put at its top level), in force": 27,
+    "articles not reachable from the struct of their text (put at its top level), not in force": 10,
+    "ids listed for two different nodes (first kept)": 25,
+    "section files that no file lists (their children are put at the top level)": 72,
+    "tags that name a text by a version id instead of its CID": 312,
+    "text directories present on both sides": 704,
+    "texts with two versions in force (the later one is used)": 5
+  },
+  "dangling_refs_total": 339,
+  "dead_refs_total": 29742,
+  "stale_ids_total": 67320
+}

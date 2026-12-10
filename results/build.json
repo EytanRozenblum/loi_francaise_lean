@@ -1,0 +1,16 @@
+{
+  "exit_status": 0,
+  "wall_clock_seconds": 806,
+  "wall_clock": "13 min",
+  "cpu_seconds": 4552,
+  "peak_rss_per_process_mb": 1601,
+  "modules_built": 508,
+  "lean_num_threads": 6,
+  "machine": "10 cores and 16 GB of RAM (Darwin, arm64)",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "axiom_audit": {
+    "theorems": 261737,
+    "declarations": 512110,
+    "axioms": []
+  }
+}

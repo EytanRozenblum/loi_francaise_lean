@@ -1,0 +1,41 @@
+# Full build: elaborates every module and kernel-checks all theorems, as tools/build.sh does.
+#
+# Untested on GitHub. Basis: the local full build recorded in results/build.json. A standard
+# GitHub-hosted runner has 4 vCPU and 16 GB of RAM; each Lean job needs about 2 GB, hence two
+# jobs here.
+#
+# No .lake cache on purpose: the point of this job is a clean check of every module, and a
+# restored cache would let Lake skip modules whose inputs did not change.
+name: Full build
+
+on:
+  workflow_dispatch:   # manual only: start it from the Actions tab
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          use-github-cache: false
+      - name: Full lake build
+        shell: bash   # -eo pipefail: the step fails if lake fails, despite the tee
+        env:
+          LEAN_NUM_THREADS: "2"
+        run: /usr/bin/time -v lake build 2>&1 | tee build.log
+      - name: Disk and memory used
+        if: always()
+        run: |
+          du -sh .lake || true
+          df -h . || true
+          grep -E "Elapsed|Maximum resident|Exit status" build.log || true
